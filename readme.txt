@@ -1,3 +1,7 @@
+This is all out of date by now pretty much, so you probably shouldn't use these. The Stanley Parable DLLs should still work but I've done more on my own since. In the future if I ever release anything again it'll be scripts to do these things rather than the binaries themselves.
+
+---
+
 Portal 2
 	// Note: These dll's seem to have been updated since I modified them. Worst case scenario, there are a few bugs that aren't fixed (in recent Portal 2 updates). I'll modify the more up-to-date dll's eventually.
 	Client.dll - sets the env_projectedtexture limit to 8 (Soft Limit)
